@@ -29,6 +29,7 @@ Melhor tratamento de mensagens de erro
 Melhorar a navegação, adicionar gerenciamento de perfil do usuário
 Adicionar novas funcionalidades como prazos, horarios e notificações
 Login com redes sociais (Google, Apple, Facebook, etc)
+Melhoria nas regras do Firestore para permitir apenas que o Cloud Functions crie e edite tarefas.
 Integração com meio de pagamento para subscriptions premium
 
 
